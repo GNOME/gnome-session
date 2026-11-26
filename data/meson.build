@@ -101,3 +101,10 @@ if get_option('mimeapps')
     install_dir: session_datadir / 'applications',
   )
 endif
+
+if get_option('intentapps')
+  install_data(
+    'gnome-intentapps.list',
+    install_dir: session_datadir / 'applications',
+  )
+endif
