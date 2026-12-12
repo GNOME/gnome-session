@@ -2,318 +2,186 @@
 # This file is distributed under the same license as the PACKAGE package.
 # Samúel Jón Gunnarsson <sammi@techattack.nu>, 2003.
 # Richard Allen <ra@ra.is>, 2003.
-# Sveinn í Felli <sv1@fellsnet.is>, 2015, 2017, 2019, 2021.
+# SPDX-FileCopyrightText: 2015, 2017, 2019, 2021, 2026 Sveinn í Felli <sv1@fellsnet.is>
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-session\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-session/issues\n"
-"POT-Creation-Date: 2021-10-12 22:51+0000\n"
-"PO-Revision-Date: 2021-12-13 09:15+0000\n"
+"POT-Creation-Date: 2026-02-27 22:48+0000\n"
+"PO-Revision-Date: 2026-12-12 12:16+0000\n"
 "Last-Translator: Sveinn í Felli <sv1@fellsnet.is>\n"
-"Language-Team: Icelandic <translation-team-is@lists.sourceforge.org>\n"
+"Language-Team: Icelandic\n"
 "Language: is\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 19.12.3\n"
+"X-Generator: Lokalize 23.08.5\n"
 
-#: data/gnome-custom-session.desktop.in.in:3
-msgid "Custom"
-msgstr "Sérsniðið"
-
-#: data/gnome-custom-session.desktop.in.in:4
-msgid "This entry lets you select a saved session"
-msgstr "Þessi færsla gerir þér kleift að velja vistaða setu"
-
-#: data/gnome.desktop.in.in:3 data/gnome.session.desktop.in.in:3
+#: data/gnome.desktop.in.in:2 data/gnome.session.desktop:2
 msgid "GNOME"
 msgstr "GNOME"
 
-#: data/gnome.desktop.in.in:4 data/gnome-wayland.desktop.in.in:4
-#: data/gnome-xorg.desktop.in.in:4
+#: data/gnome.desktop.in.in:3
 msgid "This session logs you into GNOME"
 msgstr "Þessi seta skráir þig inn í GNOME"
 
-#: data/gnome-dummy.session.desktop.in.in:3
-msgid "GNOME dummy"
-msgstr "GNOME sýnishorn"
-
-#: data/gnome-wayland.desktop.in.in:3
-#| msgid "GNOME on Xorg"
-msgid "GNOME on Wayland"
-msgstr "GNOME á Wayland"
-
-#: data/gnome-xorg.desktop.in.in:3
-msgid "GNOME on Xorg"
-msgstr "GNOME á Xorg"
-
-#: data/org.gnome.SessionManager.gschema.xml.in:5
-msgid "Save sessions"
-msgstr "Vista setur"
-
-#: data/org.gnome.SessionManager.gschema.xml.in:6
-msgid "If enabled, gnome-session will save the session automatically."
-msgstr "Ef virkt mun gnome-session vista setuna sjálkrafa."
-
-#: data/org.gnome.SessionManager.gschema.xml.in:10
-msgid "Save this session"
-msgstr "Vista þessa setu"
-
-#: data/org.gnome.SessionManager.gschema.xml.in:11
-msgid ""
-"When enabled, gnome-session will automatically save the next session at log "
-"out even if auto saving is disabled."
-msgstr ""
-"Ef virkt mun gnome-session vista næstu setu sjálkrafa við útskráningu jafnvel "
-"þótt sjálfvirk vistun á setu sé óvirk."
-
-#: data/org.gnome.SessionManager.gschema.xml.in:15
+#: data/org.gnome.SessionManager.gschema.xml:5
 msgid "Logout prompt"
 msgstr "Staðfesta útskráningu"
 
-#: data/org.gnome.SessionManager.gschema.xml.in:16
+#: data/org.gnome.SessionManager.gschema.xml:6
 msgid "If enabled, gnome-session will prompt the user before ending a session."
 msgstr ""
 "Ef virkt mun gnome-session spyrja um staðfestingu áður en setu er lokið."
 
-#: data/org.gnome.SessionManager.gschema.xml.in:20
+#: data/org.gnome.SessionManager.gschema.xml:10
 msgid "Show the fallback warning"
 msgstr "Birta varaaðvörun"
 
-#: data/org.gnome.SessionManager.gschema.xml.in:21
+#: data/org.gnome.SessionManager.gschema.xml:11
 msgid ""
 "If enabled, gnome-session will display a warning dialog after login if the "
 "session was automatically fallen back."
 msgstr ""
-"Ef virkt mun gnome-session birta aðvörun eftir innskráningu ef sjálfkrafa var "
-"notuð varaseta."
+"Ef virkt mun gnome-session birta aðvörun eftir innskráningu ef sjálfkrafa "
+"var notuð varaseta."
 
-#: data/session-selector.ui:15
-msgid "Custom Session"
-msgstr "Sérsniðin seta"
-
-#: data/session-selector.ui:50 tools/gnome-session-selector.c:102
-msgid "Please select a custom session to run"
-msgstr "Veldu sérsniðna setu til að keyra"
-
-#: data/session-selector.ui:105
-msgid "_New Session"
-msgstr "_Ný seta"
-
-#: data/session-selector.ui:119
-msgid "_Remove Session"
-msgstr "Fja_rlægja setu"
-
-#: data/session-selector.ui:133
-msgid "Rena_me Session"
-msgstr "Endur_nefna setu"
-
-#: data/session-selector.ui:168
-msgid "_Continue"
-msgstr "_Áfram"
-
-#: gnome-session/gsm-fail-whale-dialog.c:318
-msgid "Oh no!  Something has gone wrong."
-msgstr "Úbbs! Eitthvað hefur farið úrskeiðis núna."
-
-#: gnome-session/gsm-fail-whale-dialog.c:325
-msgid ""
-"A problem has occurred and the system can’t recover. Please contact a system "
-"administrator"
-msgstr ""
-"Vandamál kom upp og kerfið nær ekki að vinna sig út úr því. Hafðu samband "
-"við kerfisstjóra"
-
-#: gnome-session/gsm-fail-whale-dialog.c:327
-msgid ""
-"A problem has occurred and the system can’t recover. All extensions have "
-"been disabled as a precaution."
-msgstr ""
-"Vandamál kom upp og kerfið nær ekki að vinna sig út úr því. Allar viðbætur "
-"hafa verið gerðar óvirkar í varúðarskyni."
-
-#: gnome-session/gsm-fail-whale-dialog.c:329
-msgid ""
-"A problem has occurred and the system can’t recover.\n"
-"Please log out and try again."
-msgstr ""
-"Vandamál kom upp og kerfið nær ekki að vinna sig út úr því.\n"
-"Skráðu þig út og reyndu aftur."
-
-#: gnome-session/gsm-fail-whale-dialog.c:344
-msgid "_Log Out"
-msgstr "_Útskrá"
-
-#: gnome-session/gsm-fail-whale-dialog.c:412 gnome-session/main.c:404
-msgid "Enable debugging code"
-msgstr "Virkja aflúsunarham"
-
-#: gnome-session/gsm-fail-whale-dialog.c:413
-msgid "Allow logout"
-msgstr "Leyfa að skrá sig út"
-
-#: gnome-session/gsm-fail-whale-dialog.c:414
-msgid "Show extension warning"
-msgstr "Birta aðvörun vegna skráaendinga"
-
-#: gnome-session/gsm-manager.c:1289 gnome-session/gsm-manager.c:1999
+#: gnome-session/gsm-manager.c:718 gnome-session/gsm-manager.c:1056
 msgid "Not responding"
 msgstr "Svarar ekki"
 
-#: gnome-session/gsm-util.c:431
+#: gnome-session/gsm-util.c:170
 msgid "_Log out"
 msgstr "S_krá út"
 
-#. It'd be really surprising to reach this code: if we're here,
-#. * then the XSMP client already has set several XSMP
-#. * properties. But it could still be that SmProgram is not set.
-#.
-#: gnome-session/gsm-xsmp-client.c:557
-msgid "Remembered Application"
-msgstr "Munað forrit"
-
-#: gnome-session/gsm-xsmp-client.c:1216
-msgid "This program is blocking logout."
-msgstr "Þetta forrit hindrar útskráningu."
-
-#: gnome-session/gsm-xsmp-server.c:338
-msgid ""
-"Refusing new client connection because the session is currently being shut "
-"down\n"
-msgstr ""
-"Leyfi biðlara ekki að tengjast vegna þess að það er verið að slökkva á "
-"þessari setu\n"
-
-#: gnome-session/gsm-xsmp-server.c:605
-#, c-format
-msgid "Could not create ICE listening socket: %s"
-msgstr "Gat ekki búið til ICE hlustunar tengi: %s"
-
-#: gnome-session/main.c:398
-msgid "Running as systemd service"
-msgstr "Keyra sem systemd-þjónustu"
-
-#: gnome-session/main.c:399
-msgid "Use systemd session management"
-msgstr "Nota systemd-setustýringu"
-
-#: gnome-session/main.c:401
-msgid "Use builtin session management (rather than the systemd based one)"
-msgstr "Nota innbyggða setustýringu (fremur en þessa úr systemd)"
-
-#: gnome-session/main.c:402
-msgid "Override standard autostart directories"
-msgstr "Ekki nota sjálfgefna möppu fyrir sjálfvirka ræsingu"
-
-#: gnome-session/main.c:402
-msgid "AUTOSTART_DIR"
-msgstr "AUTOSTART_DIR"
-
-#: gnome-session/main.c:403
+#: gnome-session/leader-main.c:193 gnome-session/service-main.c:148
 msgid "Session to use"
 msgstr "Setan sem á að nota"
 
-#: gnome-session/main.c:403
+#: gnome-session/leader-main.c:193 gnome-session/service-main.c:148
 msgid "SESSION_NAME"
 msgstr "SESSION_NAME"
 
-#: gnome-session/main.c:405
-msgid "Do not load user-specified applications"
-msgstr "Ekki hlaða inn forritum völdum að notanda"
+#: gnome-session/leader-main.c:194
+msgid "Enable debugging code"
+msgstr "Virkja aflúsunarham"
 
-#: gnome-session/main.c:406
+#: gnome-session/leader-main.c:195
 msgid "Version of this application"
 msgstr "Útgáfa þessa forrits"
 
-#. Translators: the 'fail whale' is the black dialog we show when something goes seriously wrong
-#: gnome-session/main.c:408
-msgid "Show the fail whale dialog for testing"
-msgstr "Birta 'bilaða bilunargluggann' til prófunar"
+#: gnome-session/leader-main.c:196
+msgid "This option is ignored"
+msgstr ""
 
-#: gnome-session/main.c:409
-msgid "Disable hardware acceleration check"
-msgstr "Gera prófun á vélbúnaðarhröðun óvirka"
+#: gnome-session/leader-main.c:197
+msgid "Don't re-exec into a login shell"
+msgstr ""
 
-#: gnome-session/main.c:441
+#: gnome-session/leader-main.c:211 gnome-session/service-main.c:157
 msgid " — the GNOME session manager"
 msgstr " — GNOME setustýringin"
 
-#: tools/gnome-session-ctl.c:245
+#: tools/gnome-session-ctl.c:247
 msgid "Start gnome-session-shutdown.target"
 msgstr "Ræsa gnome-session-shutdown.target"
 
-#: tools/gnome-session-ctl.c:246
+#: tools/gnome-session-ctl.c:248
 msgid ""
 "Start gnome-session-shutdown.target when receiving EOF or a single byte on "
 "stdin"
 msgstr ""
 "Ræsa gnome-session-shutdown.target þegar EOF eða stakt bæti berast á stdin"
 
-#: tools/gnome-session-ctl.c:247
+#: tools/gnome-session-ctl.c:249
 msgid "Signal initialization done to gnome-session"
 msgstr "Frumstilling merkis lokið til gnome-session"
 
-#: tools/gnome-session-ctl.c:248
+#: tools/gnome-session-ctl.c:250
 msgid "Restart dbus.service if it is running"
 msgstr "Endurræsa dbus.service ef það er í gangi"
 
-#: tools/gnome-session-ctl.c:249
+#: tools/gnome-session-ctl.c:251
+#| msgid ""
+#| "Run from ExecStopPost to start gnome-session-failed.target on service "
+#| "failure"
 msgid ""
-"Run from ExecStopPost to start gnome-session-failed.target on service failure"
+"Run from ExecStopPost to start gnome-session-shutdown.target on service "
+"failure"
 msgstr ""
-"Keyra úr ExecStopPost til að ræsa gnome-session-failed.target þegar þjónusta"
-" bregst"
+"Keyra úr ExecStopPost til að ræsa gnome-session-shutdown.target þegar"
+" þjónusta bregst"
 
-#: tools/gnome-session-ctl.c:279
+#: tools/gnome-session-ctl.c:281
+#, c-format
 msgid "Program needs exactly one parameter"
 msgstr "Forritið þarfnast nákvælega eins viðfangs"
 
-#: tools/gnome-session-inhibit.c:108
+#: tools/gnome-session-inhibit.c:68
 #, c-format
-msgid ""
-"%s [OPTION…] COMMAND\n"
-"\n"
-"Execute COMMAND while inhibiting some session functionality.\n"
-"\n"
-"  -h, --help        Show this help\n"
-"  --version         Show program version\n"
-"  --app-id ID       The application id to use\n"
-"                    when inhibiting (optional)\n"
-"  --reason REASON   The reason for inhibiting (optional)\n"
-"  --inhibit ARG     Things to inhibit, colon-separated list of:\n"
-"                    logout, switch-user, suspend, idle, automount\n"
-"  --inhibit-only    Do not launch COMMAND and wait forever instead\n"
-"  -l, --list        List the existing inhibitions, and exit\n"
-"\n"
-"If no --inhibit option is specified, idle is assumed.\n"
+msgid "Unknown inhibit argument: %s"
 msgstr ""
-"%s [VALKOSTUR…] SKIPUN\n"
-"\n"
-"Keyrir SKIPUN en kemur í veg fyrir einhverja eiginleika setu.\n"
-"\n"
-"  -h, --help        Birtir þessa hjálp\n"
-"  --version         Birtir útgáfuupplýsingar\n"
-"  --app-id ID       Auðkenni forritsins sem á að nota\n"
-"                    við hindrun - inhibit (valkvætt)\n"
-"  --reason REASON   Ástæða fyrir hindrunum (valkvætt)\n"
-"  --inhibit ARG     Hvað á að hindra, listi með kommuaðgreinum:\n"
-"                    logout, switch-user, suspend, idle, automount\n"
-"  --inhibit-only    Ekki keyra SKIPUN og þess í stað bíða til eilífðar\n"
-" -l, --list        Telur upp fyrirliggjandi hindranir og hættir\n"
-"\n"
-"Ef engin --inhibit kostur er tilgreindur, ganga út frá 'idle' sem vísu.\n"
 
 #: tools/gnome-session-inhibit.c:288
 #, c-format
-msgid "Failed to execute %s\n"
-msgstr "Mistókst að keyra %s\n"
+#| msgid "Failed to execute %s\n"
+msgid "Failed to execute %s: %m\n"
+msgstr "Mistókst að keyra %s: %m\n"
 
-#: tools/gnome-session-inhibit.c:352 tools/gnome-session-inhibit.c:362
-#: tools/gnome-session-inhibit.c:372
-#, c-format
-msgid "%s requires an argument\n"
-msgstr "%s krefst færibreytu\n"
+#: tools/gnome-session-inhibit.c:360
+msgid "Show program version"
+msgstr "Birta útgáfu forrits"
+
+#: tools/gnome-session-inhibit.c:361
+msgid "The application id to use when inhibiting (optional)"
+msgstr ""
+
+#: tools/gnome-session-inhibit.c:361
+msgid "ID"
+msgstr "AUÐKENNI"
+
+#: tools/gnome-session-inhibit.c:362
+msgid "The reason for inhibiting (optional)"
+msgstr ""
+
+#: tools/gnome-session-inhibit.c:362
+msgid "REASON"
+msgstr "ÁSTÆÐA"
+
+#: tools/gnome-session-inhibit.c:363
+msgid "Add action to inhibit (repeatable)"
+msgstr ""
+
+#: tools/gnome-session-inhibit.c:363
+msgid "ACTION"
+msgstr "AÐGERÐ"
+
+#: tools/gnome-session-inhibit.c:364
+msgid "Do not launch COMMAND and wait forever instead"
+msgstr ""
+
+#: tools/gnome-session-inhibit.c:365
+msgid "List the existing inhibitions, and exit"
+msgstr ""
+
+#: tools/gnome-session-inhibit.c:377
+msgid "COMMAND"
+msgstr "SKIPUN"
+
+#: tools/gnome-session-inhibit.c:383
+msgid "Execute COMMAND while inhibiting some session functionality."
+msgstr ""
+
+#: tools/gnome-session-inhibit.c:384
+msgid ""
+"Valid ACTION values are: logout, switch-user, suspend, idle, and automount.\n"
+"If no --inhibit options are specified, idle is assumed."
+msgstr ""
+
+#: tools/gnome-session-inhibit.c:409
+msgid "Neither COMMAND nor --inhibit-only were specified."
+msgstr ""
 
 #: tools/gnome-session-quit.c:50
 msgid "Log out"
@@ -343,28 +211,185 @@ msgstr "Ekki tókst að tengjast setustjóra"
 msgid "Program called with conflicting options"
 msgstr "Kallað á forrit með röngum stillingum"
 
-#: tools/gnome-session-selector.c:61
+#~ msgid "Custom"
+#~ msgstr "Sérsniðið"
+
+#~ msgid "This entry lets you select a saved session"
+#~ msgstr "Þessi færsla gerir þér kleift að velja vistaða setu"
+
+#~ msgid "GNOME dummy"
+#~ msgstr "GNOME sýnishorn"
+
+#~| msgid "GNOME on Xorg"
+#~ msgid "GNOME on Wayland"
+#~ msgstr "GNOME á Wayland"
+
+#~ msgid "GNOME on Xorg"
+#~ msgstr "GNOME á Xorg"
+
+#~ msgid "Save sessions"
+#~ msgstr "Vista setur"
+
+#~ msgid "If enabled, gnome-session will save the session automatically."
+#~ msgstr "Ef virkt mun gnome-session vista setuna sjálkrafa."
+
+#~ msgid "Save this session"
+#~ msgstr "Vista þessa setu"
+
+#~ msgid ""
+#~ "When enabled, gnome-session will automatically save the next session at "
+#~ "log out even if auto saving is disabled."
+#~ msgstr ""
+#~ "Ef virkt mun gnome-session vista næstu setu sjálkrafa við útskráningu "
+#~ "jafnvel þótt sjálfvirk vistun á setu sé óvirk."
+
+#~ msgid "Custom Session"
+#~ msgstr "Sérsniðin seta"
+
+#~ msgid "Please select a custom session to run"
+#~ msgstr "Veldu sérsniðna setu til að keyra"
+
+#~ msgid "_New Session"
+#~ msgstr "_Ný seta"
+
+#~ msgid "_Remove Session"
+#~ msgstr "Fja_rlægja setu"
+
+#~ msgid "Rena_me Session"
+#~ msgstr "Endur_nefna setu"
+
+#~ msgid "_Continue"
+#~ msgstr "_Áfram"
+
+#~ msgid "Oh no!  Something has gone wrong."
+#~ msgstr "Úbbs! Eitthvað hefur farið úrskeiðis núna."
+
+#~ msgid ""
+#~ "A problem has occurred and the system can’t recover. Please contact a "
+#~ "system administrator"
+#~ msgstr ""
+#~ "Vandamál kom upp og kerfið nær ekki að vinna sig út úr því. Hafðu samband "
+#~ "við kerfisstjóra"
+
+#~ msgid ""
+#~ "A problem has occurred and the system can’t recover. All extensions have "
+#~ "been disabled as a precaution."
+#~ msgstr ""
+#~ "Vandamál kom upp og kerfið nær ekki að vinna sig út úr því. Allar "
+#~ "viðbætur hafa verið gerðar óvirkar í varúðarskyni."
+
+#~ msgid ""
+#~ "A problem has occurred and the system can’t recover.\n"
+#~ "Please log out and try again."
+#~ msgstr ""
+#~ "Vandamál kom upp og kerfið nær ekki að vinna sig út úr því.\n"
+#~ "Skráðu þig út og reyndu aftur."
+
+#~ msgid "_Log Out"
+#~ msgstr "_Útskrá"
+
+#~ msgid "Allow logout"
+#~ msgstr "Leyfa að skrá sig út"
+
+#~ msgid "Show extension warning"
+#~ msgstr "Birta aðvörun vegna skráaendinga"
+
+#~ msgid "Remembered Application"
+#~ msgstr "Munað forrit"
+
+#~ msgid "This program is blocking logout."
+#~ msgstr "Þetta forrit hindrar útskráningu."
+
+#~ msgid ""
+#~ "Refusing new client connection because the session is currently being "
+#~ "shut down\n"
+#~ msgstr ""
+#~ "Leyfi biðlara ekki að tengjast vegna þess að það er verið að slökkva á "
+#~ "þessari setu\n"
+
 #, c-format
-msgid "Session %d"
-msgstr "Seta %d"
+#~ msgid "Could not create ICE listening socket: %s"
+#~ msgstr "Gat ekki búið til ICE hlustunar tengi: %s"
 
-#: tools/gnome-session-selector.c:107
-msgid ""
-"Session names are not allowed to start with “.” or contain “/” characters"
-msgstr "Heiti setu má ekki byrja á '.' eða innihalda '/' stafi"
+#~ msgid "Running as systemd service"
+#~ msgstr "Keyra sem systemd-þjónustu"
 
-#: tools/gnome-session-selector.c:111
-msgid "Session names are not allowed to start with “.”"
-msgstr "Heiti setu má ekki byrja á '.'"
+#~ msgid "Use systemd session management"
+#~ msgstr "Nota systemd-setustýringu"
 
-#: tools/gnome-session-selector.c:115
-msgid "Session names are not allowed to contain “/” characters"
-msgstr "Heiti setu má ekki innihalda '/' stafi"
+#~ msgid "Use builtin session management (rather than the systemd based one)"
+#~ msgstr "Nota innbyggða setustýringu (fremur en þessa úr systemd)"
 
-#: tools/gnome-session-selector.c:123
+#~ msgid "Override standard autostart directories"
+#~ msgstr "Ekki nota sjálfgefna möppu fyrir sjálfvirka ræsingu"
+
+#~ msgid "AUTOSTART_DIR"
+#~ msgstr "AUTOSTART_DIR"
+
+#~ msgid "Do not load user-specified applications"
+#~ msgstr "Ekki hlaða inn forritum völdum að notanda"
+
+#~ msgid "Show the fail whale dialog for testing"
+#~ msgstr "Birta 'bilaða bilunargluggann' til prófunar"
+
+#~ msgid "Disable hardware acceleration check"
+#~ msgstr "Gera prófun á vélbúnaðarhröðun óvirka"
+
 #, c-format
-msgid "A session named “%s” already exists"
-msgstr "Seta með heitinu '%s' er þegar til"
+#~ msgid ""
+#~ "%s [OPTION…] COMMAND\n"
+#~ "\n"
+#~ "Execute COMMAND while inhibiting some session functionality.\n"
+#~ "\n"
+#~ "  -h, --help        Show this help\n"
+#~ "  --version         Show program version\n"
+#~ "  --app-id ID       The application id to use\n"
+#~ "                    when inhibiting (optional)\n"
+#~ "  --reason REASON   The reason for inhibiting (optional)\n"
+#~ "  --inhibit ARG     Things to inhibit, colon-separated list of:\n"
+#~ "                    logout, switch-user, suspend, idle, automount\n"
+#~ "  --inhibit-only    Do not launch COMMAND and wait forever instead\n"
+#~ "  -l, --list        List the existing inhibitions, and exit\n"
+#~ "\n"
+#~ "If no --inhibit option is specified, idle is assumed.\n"
+#~ msgstr ""
+#~ "%s [VALKOSTUR…] SKIPUN\n"
+#~ "\n"
+#~ "Keyrir SKIPUN en kemur í veg fyrir einhverja eiginleika setu.\n"
+#~ "\n"
+#~ "  -h, --help        Birtir þessa hjálp\n"
+#~ "  --version         Birtir útgáfuupplýsingar\n"
+#~ "  --app-id ID       Auðkenni forritsins sem á að nota\n"
+#~ "                    við hindrun - inhibit (valkvætt)\n"
+#~ "  --reason REASON   Ástæða fyrir hindrunum (valkvætt)\n"
+#~ "  --inhibit ARG     Hvað á að hindra, listi með kommuaðgreinum:\n"
+#~ "                    logout, switch-user, suspend, idle, automount\n"
+#~ "  --inhibit-only    Ekki keyra SKIPUN og þess í stað bíða til eilífðar\n"
+#~ " -l, --list        Telur upp fyrirliggjandi hindranir og hættir\n"
+#~ "\n"
+#~ "Ef engin --inhibit kostur er tilgreindur, ganga út frá 'idle' sem vísu.\n"
+
+#, c-format
+#~ msgid "%s requires an argument\n"
+#~ msgstr "%s krefst færibreytu\n"
+
+#, c-format
+#~ msgid "Session %d"
+#~ msgstr "Seta %d"
+
+#~ msgid ""
+#~ "Session names are not allowed to start with “.” or contain “/” characters"
+#~ msgstr "Heiti setu má ekki byrja á '.' eða innihalda '/' stafi"
+
+#~ msgid "Session names are not allowed to start with “.”"
+#~ msgstr "Heiti setu má ekki byrja á '.'"
+
+#~ msgid "Session names are not allowed to contain “/” characters"
+#~ msgstr "Heiti setu má ekki innihalda '/' stafi"
+
+#, c-format
+#~ msgid "A session named “%s” already exists"
+#~ msgstr "Seta með heitinu '%s' er þegar til"
 
 #~ msgid "This session logs you into GNOME, using Wayland"
 #~ msgstr "Þessi seta skráir þig inn í GNOME með Wayland undirkerfinu"
@@ -705,3 +730,4 @@ msgstr "Seta með heitinu '%s' er þegar til"
 
 #~ msgid "Save current state of desktop"
 #~ msgstr "Vista núverandi stöðu skjáborðs"
+
