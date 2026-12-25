@@ -16,7 +16,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gnome-session\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-session/issues\n"
-"POT-Creation-Date: 2026-02-27 22:48+0000\n"
+"POT-Creation-Date: 2026-07-13 16:21+0000\n"
 "PO-Revision-Date: 2026-04-23 16:49+0200\n"
 "Last-Translator: Jose Riha <jose1711@gmail.com>\n"
 "Language-Team: Slovak <gnome-sk-list@gnome.org>\n"
@@ -59,19 +59,19 @@ msgstr ""
 "Ak je povolené, gnome-session zobrazí po prihlásení upozornenie, ak sa "
 "automaticky použije záchranný režim."
 
-#: gnome-session/gsm-manager.c:718 gnome-session/gsm-manager.c:1056
+#: gnome-session/gsm-manager.c:718 gnome-session/gsm-manager.c:1053
 msgid "Not responding"
 msgstr "Neodpovedá"
 
 # button
-#: gnome-session/gsm-util.c:170
+#: gnome-session/gsm-util.c:125
 msgid "_Log out"
 msgstr "Odh_lásiť sa"
 
 # cmd desc
 #: gnome-session/leader-main.c:193 gnome-session/service-main.c:148
 msgid "Session to use"
-msgstr "Relácia, ktorá bude použitá"
+msgstr "Relácia, ktorá sa má použiť"
 
 #: gnome-session/leader-main.c:193 gnome-session/service-main.c:148
 msgid "SESSION_NAME"
@@ -113,7 +113,7 @@ msgstr ""
 
 #: tools/gnome-session-ctl.c:249
 msgid "Signal initialization done to gnome-session"
-msgstr "Signalizuje dokončenie inicializácie pre gnome-session"
+msgstr "Oznámi správcovi relácie gnome-session dokončenie inicializácie"
 
 #: tools/gnome-session-ctl.c:250
 msgid "Restart dbus.service if it is running"
@@ -147,9 +147,9 @@ msgid "Show program version"
 msgstr "Zobrazí verziu programu"
 
 #: tools/gnome-session-inhibit.c:361
-msgid "The application id to use when inhibiting (optional)"
+msgid "Identifikátor aplikácie, ktorý sa má použiť na blokovanie (voliteľný)"
 msgstr ""
-"Identifikátor aplikácie, ktorý sa má použiť počas potláčania (voliteľný)"
+"Identifikátor aplikácie, ktorý sa má použiť na blokovanie (voliteľný)"
 
 #: tools/gnome-session-inhibit.c:361
 msgid "ID"
@@ -157,7 +157,7 @@ msgstr "IDENTIFIKÁTOR"
 
 #: tools/gnome-session-inhibit.c:362
 msgid "The reason for inhibiting (optional)"
-msgstr "Dôvod potlačenia (voliteľný)"
+msgstr "Dôvod blokovania (voliteľný)"
 
 #: tools/gnome-session-inhibit.c:362
 msgid "REASON"
@@ -165,7 +165,7 @@ msgstr "DÔVOD"
 
 #: tools/gnome-session-inhibit.c:363
 msgid "Add action to inhibit (repeatable)"
-msgstr "Pridá akciu na potlačenie (opakovateľné)"
+msgstr "Pridá akciu, ktorej sa má zabrániť (možno opakovať)"
 
 #: tools/gnome-session-inhibit.c:363
 msgid "ACTION"
@@ -177,7 +177,7 @@ msgstr "Nespustí PRÍKAZ, ale bude miesto toho čakať donekonečna"
 
 #: tools/gnome-session-inhibit.c:365
 msgid "List the existing inhibitions, and exit"
-msgstr "Vypíše existujúce potláčania a ukončí sa"
+msgstr "Vypíše existujúce blokovania a ukončí sa"
 
 #: tools/gnome-session-inhibit.c:377
 msgid "COMMAND"
@@ -185,14 +185,15 @@ msgstr "PRÍKAZ"
 
 #: tools/gnome-session-inhibit.c:383
 msgid "Execute COMMAND while inhibiting some session functionality."
-msgstr "Spustí PRÍKAZ počas potlačenia niektorých funkcií relácie."
+msgstr "Spustí PRÍKAZ a pritom zabráni vykonaniu niektorých činností relácie."
 
 #: tools/gnome-session-inhibit.c:384
 msgid ""
 "Valid ACTION values are: logout, switch-user, suspend, idle, and automount.\n"
 "If no --inhibit options are specified, idle is assumed."
 msgstr ""
-"Platné hodnoty pre AKCIA sú: logout, switch-user, suspend, idle a automount.\n"
+"Platné hodnoty pre AKCIA sú: logout, switch-user, suspend, idle a "
+"automount.\n"
 "Ak nie je určená žiadna voľba --inhibit, predpokladá sa idle."
 
 #: tools/gnome-session-inhibit.c:409
@@ -217,7 +218,7 @@ msgstr "Uskutoční reštart"
 # cmd desc
 #: tools/gnome-session-quit.c:53
 msgid "Ignoring any existing inhibitors"
-msgstr "Ignoruje akékoľvek potlačenia"
+msgstr "Ignoruje všetky existujúce blokovania"
 
 # cmd desc
 #: tools/gnome-session-quit.c:54
@@ -230,7 +231,7 @@ msgstr "Nepodarilo sa pripojiť k správcovi relácií"
 
 #: tools/gnome-session-quit.c:198
 msgid "Program called with conflicting options"
-msgstr "Program volaný s konfliktnými voľbami"
+msgstr "Program bol spustený s navzájom nezlučiteľnými voľbami"
 
 #~ msgid "GNOME on Wayland"
 #~ msgstr "GNOME cez Wayland"
