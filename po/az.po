@@ -2,20 +2,21 @@
 # Copyright (C) 200 Free Software Foundation, Inc.
 # Vasif Ismailoglu MD <azerb_linux@hotmail.com>, 2000, 2001, 2002.
 # Mətin Əmirov <metin@karegen.com>, 2002, 2003, 2004
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: gnome-core 1.2.99\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-session/issues\n"
 "POT-Creation-Date: 2026-07-13 16:21+0000\n"
-"PO-Revision-Date: 2026-11-06 21:15+0400\n"
-"Last-Translator: Mətin Əmirov <metin@karegen.com>\n"
-"Language-Team: Azerbaijani <translation-team-az@lists.sourceforge.net>\n"
+"PO-Revision-Date: 2026-12-26 04:00+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
 "Language: az\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 3.10\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: data/gnome.desktop.in.in:2 data/gnome.session.desktop:2
 msgid "GNOME"
@@ -23,26 +24,30 @@ msgstr "GNOME"
 
 #: data/gnome.desktop.in.in:3
 msgid "This session logs you into GNOME"
-msgstr "Bu oturum sizi GNOME-a daxil edir"
+msgstr "Bu seans sizi GNOME-a daxil edir"
 
 #: data/org.gnome.SessionManager.gschema.xml:5
 msgid "Logout prompt"
-msgstr "Çıxış təstiqi"
+msgstr "Çıxış təsdiqi"
 
 #: data/org.gnome.SessionManager.gschema.xml:6
-msgid "If enabled, gnome-session will prompt the user before ending a session."
+msgid ""
+"If enabled, gnome-session will prompt the user before ending a session."
 msgstr ""
-"Bu fəallaşdırılıbsa, GNOME oturumu sonlandırmadan öncə təsdiq istəyəcəkdir."
+"Aktivləşdirildikdə, gnome-session seansı bitirməzdən əvvəl istifadəçidən "
+"təsdiq istəyəcək."
 
 #: data/org.gnome.SessionManager.gschema.xml:10
 msgid "Show the fallback warning"
-msgstr ""
+msgstr "Ehtiyat rejim xəbərdarlığını göstər"
 
 #: data/org.gnome.SessionManager.gschema.xml:11
 msgid ""
 "If enabled, gnome-session will display a warning dialog after login if the "
 "session was automatically fallen back."
 msgstr ""
+"Aktivləşdirildikdə, seans avtomatik olaraq ehtiyat rejimə keçibsə, gnome-"
+"session girişdən sonra xəbərdarlıq pəncərəsi göstərəcək."
 
 #: gnome-session/gsm-manager.c:718 gnome-session/gsm-manager.c:1053
 msgid "Not responding"
@@ -50,19 +55,19 @@ msgstr "Cavab vermir"
 
 #: gnome-session/gsm-util.c:125
 msgid "_Log out"
-msgstr "_Çıxış"
+msgstr "_Çıxış et"
 
 #: gnome-session/leader-main.c:193 gnome-session/service-main.c:148
 msgid "Session to use"
-msgstr "İstifadə olunacaq oturum"
+msgstr "İstifadə olunacaq seans"
 
 #: gnome-session/leader-main.c:193 gnome-session/service-main.c:148
 msgid "SESSION_NAME"
-msgstr "OTURUM_ADI"
+msgstr "SEANS_ADI"
 
 #: gnome-session/leader-main.c:194
 msgid "Enable debugging code"
-msgstr "Sazlama rejimini aç"
+msgstr "Sazlama kodunu aktivləşdir"
 
 #: gnome-session/leader-main.c:195
 msgid "Version of this application"
@@ -70,54 +75,58 @@ msgstr "Bu tətbiqin versiyası"
 
 #: gnome-session/leader-main.c:196
 msgid "This option is ignored"
-msgstr "Bu seçim görməzdən gəlinir"
+msgstr "Bu seçim nəzərə alınmır"
 
 #: gnome-session/leader-main.c:197
 msgid "Don't re-exec into a login shell"
-msgstr ""
+msgstr "Giriş qabığında yenidən icra etmə"
 
 #: gnome-session/leader-main.c:211 gnome-session/service-main.c:157
 msgid " — the GNOME session manager"
-msgstr " — GNOME oturum idarəçisi"
+msgstr " — GNOME seans meneceri"
 
 #: tools/gnome-session-ctl.c:247
 msgid "Start gnome-session-shutdown.target"
-msgstr "gnome-session-shutdown.target-i başlat"
+msgstr "gnome-session-shutdown.target vahidini başlat"
 
 #: tools/gnome-session-ctl.c:248
 msgid ""
 "Start gnome-session-shutdown.target when receiving EOF or a single byte on "
 "stdin"
 msgstr ""
+"Standart girişdən EOF və ya bir bayt alındıqda gnome-session-shutdown.target"
+" vahidini başlat"
 
 #: tools/gnome-session-ctl.c:249
 msgid "Signal initialization done to gnome-session"
-msgstr ""
+msgstr "İlkin hazırlığın bitdiyini gnome-session-a bildir"
 
 #: tools/gnome-session-ctl.c:250
 msgid "Restart dbus.service if it is running"
-msgstr "Əgər icra olunursa, dbus.service-i yenidən başlat"
+msgstr "İşləyirsə, dbus.service xidmətini yenidən başlat"
 
 #: tools/gnome-session-ctl.c:251
 msgid ""
 "Run from ExecStopPost to start gnome-session-shutdown.target on service "
 "failure"
 msgstr ""
+"Xidmət uğursuz olduqda gnome-session-shutdown.target vahidini başlatmaq üçün"
+" ExecStopPost-dan işlət"
 
 #: tools/gnome-session-ctl.c:281
 #, c-format
 msgid "Program needs exactly one parameter"
-msgstr ""
+msgstr "Proqram üçün yalnız bir parametr lazımdır"
 
 #: tools/gnome-session-inhibit.c:68
 #, c-format
 msgid "Unknown inhibit argument: %s"
-msgstr ""
+msgstr "Naməlum əngəlləmə arqumenti: %s"
 
 #: tools/gnome-session-inhibit.c:288
 #, c-format
 msgid "Failed to execute %s: %m\n"
-msgstr "%s icra oluna bilmədi: %m\n"
+msgstr "%s icra etmək mümkün olmadı: %m\n"
 
 #: tools/gnome-session-inhibit.c:360
 msgid "Show program version"
@@ -126,6 +135,7 @@ msgstr "Proqram versiyasını göstər"
 #: tools/gnome-session-inhibit.c:361
 msgid "The application id to use when inhibiting (optional)"
 msgstr ""
+"Əngəlləmə zamanı istifadə olunacaq tətbiq identifikatoru (istəyə bağlı)"
 
 #: tools/gnome-session-inhibit.c:361
 msgid "ID"
@@ -133,7 +143,7 @@ msgstr "ID"
 
 #: tools/gnome-session-inhibit.c:362
 msgid "The reason for inhibiting (optional)"
-msgstr ""
+msgstr "Əngəlləmənin səbəbi (istəyə bağlı)"
 
 #: tools/gnome-session-inhibit.c:362
 msgid "REASON"
@@ -141,7 +151,7 @@ msgstr "SƏBƏB"
 
 #: tools/gnome-session-inhibit.c:363
 msgid "Add action to inhibit (repeatable)"
-msgstr ""
+msgstr "Əngəllənəcək əməliyyat əlavə et (təkrarlana bilər)"
 
 #: tools/gnome-session-inhibit.c:363
 msgid "ACTION"
@@ -149,11 +159,11 @@ msgstr "ƏMƏLİYYAT"
 
 #: tools/gnome-session-inhibit.c:364
 msgid "Do not launch COMMAND and wait forever instead"
-msgstr "ƏMRİ işə salma və əvəzində həmişəlik gözlə"
+msgstr "ƏMRİ işə salma, əvəzinə həmişəlik gözlə"
 
 #: tools/gnome-session-inhibit.c:365
 msgid "List the existing inhibitions, and exit"
-msgstr ""
+msgstr "Mövcud əngəlləmələri sadala və çıx"
 
 #: tools/gnome-session-inhibit.c:377
 msgid "COMMAND"
@@ -161,21 +171,23 @@ msgstr "ƏMR"
 
 #: tools/gnome-session-inhibit.c:383
 msgid "Execute COMMAND while inhibiting some session functionality."
-msgstr ""
+msgstr "Bəzi seans funksiyalarını əngəlləyərək ƏMRİ icra et."
 
 #: tools/gnome-session-inhibit.c:384
 msgid ""
 "Valid ACTION values are: logout, switch-user, suspend, idle, and automount.\n"
 "If no --inhibit options are specified, idle is assumed."
 msgstr ""
+"Etibarlı ƏMƏLİYYAT dəyərləri bunlardır: logout, switch-user, suspend, idle və automount.\n"
+"Heç bir --inhibit seçimi göstərilməyibsə, idle qəbul edilir."
 
 #: tools/gnome-session-inhibit.c:409
 msgid "Neither COMMAND nor --inhibit-only were specified."
-msgstr ""
+msgstr "Nə ƏMR, nə də --inhibit-only göstərilib."
 
 #: tools/gnome-session-quit.c:50
 msgid "Log out"
-msgstr "Çıxış"
+msgstr "Çıxış et"
 
 #: tools/gnome-session-quit.c:51
 msgid "Power off"
@@ -187,19 +199,19 @@ msgstr "Yenidən başlat"
 
 #: tools/gnome-session-quit.c:53
 msgid "Ignoring any existing inhibitors"
-msgstr ""
+msgstr "Mövcud əngəlləyicilər nəzərə alınmır"
 
 #: tools/gnome-session-quit.c:54
 msgid "Don’t prompt for user confirmation"
-msgstr ""
+msgstr "İstifadəçidən təsdiq istəmə"
 
 #: tools/gnome-session-quit.c:88 tools/gnome-session-quit.c:102
 msgid "Could not connect to the session manager"
-msgstr "Oturum idarəçisinə bağlana bilmədi"
+msgstr "Seans menecerinə qoşulmaq mümkün olmadı"
 
 #: tools/gnome-session-quit.c:198
 msgid "Program called with conflicting options"
-msgstr "Proqram ziddiyyət təşkil edən seçimlərlə çağrıldı"
+msgstr "Proqram ziddiyyətli seçimlərlə çağırıldı"
 
 #~ msgid "Allow TCP connections"
 #~ msgstr "TCP bağlantılarına icazə ver"
@@ -210,10 +222,10 @@ msgstr "Proqram ziddiyyət təşkil edən seçimlərlə çağrıldı"
 #~ "ports. This option will allow connections from (authorized) remote hosts. "
 #~ "gnome-session must be restarted for this to take effect."
 #~ msgstr ""
-#~ "Təhlükəsizlik səbəbiylə _IceTcpTransNoListen() (XFree86 sistemləri)-ə "
-#~ "malik olan platformlarda, gnome-iclası TCP qapısına gələn bağlantıları "
-#~ "dinləmir. Bu seçim uzaq (icazəli) qovşaqdan bağlantılara icazə "
-#~ "verəcəkdir. Bunun fəallaşması üçün gnome-iclası yenidən başladılmalıdır."
+#~ "Təhlükəsizlik səbəbiylə _IceTcpTransNoListen() (XFree86 sistemləri)-ə malik "
+#~ "olan platformlarda, gnome-iclası TCP qapısına gələn bağlantıları dinləmir. "
+#~ "Bu seçim uzaq (icazəli) qovşaqdan bağlantılara icazə verəcəkdir. Bunun "
+#~ "fəallaşması üçün gnome-iclası yenidən başladılmalıdır."
 
 #~ msgid ""
 #~ "If enabled, gnome-session will save the session automatically. Otherwise, "
@@ -321,8 +333,7 @@ msgstr "Proqram ziddiyyət təşkil edən seçimlərlə çağrıldı"
 #~ msgid ""
 #~ "There was an error starting the GNOME Settings Daemon.\n"
 #~ "\n"
-#~ "Some things, such as themes, sounds, or background settings may not work "
-#~ "correctly."
+#~ "Some things, such as themes, sounds, or background settings may not work correctly."
 #~ msgstr ""
 #~ "GNOME Qurğular Demonu başlarkən xəta yarandı.\n"
 #~ "\n"
@@ -346,8 +357,7 @@ msgstr "Proqram ziddiyyət təşkil edən seçimlərlə çağrıldı"
 #~ msgstr ""
 #~ "\n"
 #~ "\n"
-#~ "Bir sonrakı girişinizdə GNOME hələ də Qurğular Demonunu yenidən "
-#~ "başladmaya çalışacaq."
+#~ "Bir sonrakı girişinizdə GNOME hələ də Qurğular Demonunu yenidən başladmaya çalışacaq."
 
 #~ msgid "There was an unknown activation error."
 #~ msgstr "Bilinməyən işə salma xətası yarandı."
@@ -462,10 +472,6 @@ msgstr "Proqram ziddiyyət təşkil edən seçimlərlə çağrıldı"
 
 #~ msgid "Show splash screen on _login"
 #~ msgstr "Girişdə sıçrayan _ekran göstər"
-
-#, fuzzy
-#~ msgid "As_k on logout"
-#~ msgstr "Çıxışda _təstiq istə"
 
 #~ msgid "Automatically save chan_ges to session"
 #~ msgstr "İclasa edilən dəyişiklikləri _avtomatik qeyd et"
